@@ -1,0 +1,23 @@
+Project plan, Paper 3.
+
+**1. Genome assembly of PacBio reads**
+Canu is used for the assembly. It will take approximately 11.5 hours and is needed for a lot of the later steps and will therefore be started as soon as possible.
+**1.2 Assembly evaluation**
+Both QUAST and MUMmerplot will be used to evaluate the assembly. QUAST will take around 15 minutes and MUMmerplot will take around 5 minutes. MUMmerplot generates a dotplot.
+**1.3 Structural and functional annotation**
+Annotation will be done using both Prokka and EggNOGmapper. Prokka is both for structural and functional annotation while EggNOGmapper is for functional. Prokka takes around 5 minutes. EggNOGmapper takes around an hour and will be set to HMM. 
+**1.4 Synteny comparison with a closely related genome**
+Blastn will be used to compare the assembled genome to the genome of _Leptospirillum ferrooxidans_ which will be downloaded from NCBI. ACT will be used for visualization.
+
+
+**2. Mapping and counting RNA-seq reads and analysing differential expression**
+This part will as much as possible be done parallel to the first part.
+**2.1 Trim and crop**
+This will be done for one file using Trimmomatic, which will take approximately 15 minutes. This will be started right after the genome assembly is.
+**2.2 Mapping**
+Mapping will be done using BWA and will take approximately 5 hours. This will be started after the genome assembly is done since it is used to map against.
+**2.3 Counting reads**
+Counting reads will be done using Htseq in Python and will take approximately 8 hours. This will be started once the mapping in BWA and the annotation in Prokka is finished.
+**2.4 Comparison**
+Comparison of differential expression is done with DESeq2 in R using the table obtained from Htseq and will be started once the read counting is done.  
+
