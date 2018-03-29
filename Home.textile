@@ -11,7 +11,7 @@ Blastn will be used to compare the assembled genome to the genome of _Leptospiri
 
 
 **2. Mapping and counting RNA-seq reads and analysing differential expression**
-This part will as much as possible be done parallel to the first part.
+This part will as much as possible be done in parallel to the first part to maximize the time.
 **2.1 Trim and crop**
 This will be done for one file using Trimmomatic, which will take approximately 15 minutes. This will be started right after the genome assembly is.
 **2.2 Mapping**
