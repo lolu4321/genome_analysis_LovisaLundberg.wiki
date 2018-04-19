@@ -21,3 +21,5 @@ Counting reads will be done using Htseq in Python and will take approximately 8 
 **2.4 Comparison**
 Comparison of differential expression is done with DESeq2 in R using the table obtained from Htseq and will be started once the read counting is done.  
 
+______________________________________________________________________________________________________________
+19/4: Finishing the sbatch script for DNA assembly with Canu and starting the job.
