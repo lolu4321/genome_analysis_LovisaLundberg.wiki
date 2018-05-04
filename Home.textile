@@ -24,3 +24,4 @@ Comparison of differential expression is done with DESeq2 in R using the table o
 ______________________________________________________________________________________________________________
 19/4: Finishing the sbatch script for DNA assembly with Canu and starting the job.
 25/4: Evaluated the assembly with QUAST. Annotated with PROKKA.
+4/5: Trimmed RNA using Trimmomatic.
