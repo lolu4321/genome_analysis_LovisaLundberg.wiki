@@ -25,3 +25,4 @@ ________________________________________________________________________________
 19/4: Finishing the sbatch script for DNA assembly with Canu and starting the job.
 25/4: Evaluated the assembly with QUAST. Annotated with PROKKA.
 4/5: Trimmed RNA using Trimmomatic.
+8/5: Created soft links for the trimmed RNA data and renamed the files from Trimmomatic. Indexed the data for bwa and started writing the sbatch script.
