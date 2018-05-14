@@ -27,3 +27,4 @@ ________________________________________________________________________________
 4/5: Trimmed RNA using Trimmomatic.
 8/5: Created soft links for the trimmed RNA data and renamed the files from Trimmomatic. Indexed the data for bwa and started writing the sbatch script.
 9/5: Started bwa script. Started writing sbatch script for Htseq.
+14/5: Did functional annotation with EggNOGmapper. Finished sbatch script for read counting and sent the job.
