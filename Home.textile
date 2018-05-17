@@ -17,7 +17,7 @@ This will be done for one file using Trimmomatic, which will take approximately 
 **2.2 Mapping**
 Mapping will be done using BWA and will take approximately 5 hours. This will be started after the genome assembly is done since it is used to map against.
 **2.3 Counting reads**
-Counting reads will be done using Htseq in Python and will take approximately 8 hours. This will be started once the mapping in BWA and the annotation in Prokka is finished.
+Counting reads will be done using Htseq and will take approximately 8 hours. This will be started once the mapping in BWA and the annotation in Prokka is finished.
 **2.4 Comparison**
 Comparison of differential expression is done with DESeq2 in R using the table obtained from Htseq and will be started once the read counting is done.  
 
@@ -28,3 +28,4 @@ ________________________________________________________________________________
 8/5: Created soft links for the trimmed RNA data and renamed the files from Trimmomatic. Indexed the data for bwa and started writing the sbatch script.
 9/5: Started bwa script. Started writing sbatch script for Htseq.
 14/5: Did functional annotation with EggNOGmapper. Finished sbatch script for read counting and sent the job.
+17/5: For DESeq2 5 of the 10 files from the read count is used due to duplicates of the samples. The samples taken from the mineral batch culture is compared to the samples taken from the continuous culture. SRA for continuous culture: ERR2036629, ERR2036630, ERR2036633. SRA for mineral culture: ERR2117290, ERR2117291. 
