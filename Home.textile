@@ -29,3 +29,4 @@ ________________________________________________________________________________
 9/5: Started bwa script. Started writing sbatch script for Htseq.
 14/5: Did functional annotation with EggNOGmapper. Finished sbatch script for read counting and sent the job.
 17/5: For DESeq2 5 of the 10 files from the read count is used due to duplicates of the samples. The samples taken from the mineral batch culture is compared to the samples taken from the continuous culture. SRA for continuous culture: ERR2036629, ERR2036630, ERR2036633. SRA for mineral culture: ERR2117290, ERR2117291. Did DESeq2 on the data.
+22/5: Did the synteny comparison with _Leptospirillum ferrooxidans_ using blastn.
