@@ -30,3 +30,25 @@ ________________________________________________________________________________
 14/5: Did functional annotation with EggNOGmapper. Finished sbatch script for read counting and sent the job.
 17/5: For DESeq2 5 of the 10 files from the read count is used due to duplicates of the samples. The samples taken from the mineral batch culture is compared to the samples taken from the continuous culture. SRA for continuous culture: ERR2036629, ERR2036630, ERR2036633. SRA for mineral culture: ERR2117290, ERR2117291. Did DESeq2 on the data.
 22/5: Did the synteny comparison with _Leptospirillum ferrooxidans_ using blastn.
+
+______________________________________________________________________________________________________________
+The aim of the lab work is to redo some of the work done in the paper written by Christel S. et al. The main analyses in this lab consists of the de novo assembly of the genome and the differential expression of bacteria Leptospirillum ferriphilum when grown in two different cultures, one continuous and one containing the mineral chalcopyrite. 
+
+In the article they look at the properties which make _L. ferriphilum_ a potential candidate for bioleaching. They look at the gene content and the differential expression. 
+
+**De novo genome assembly**
+The first thing I noticed when comparing the assemblies I did with the one the authors did is that mine in longer, consisting of 2,794,451 bases compared to 2,569,357 bases. I received 8 contigs and the authors received two, one of which they decided not to use. The authors used HGAP3 for the assembly while I used Canu 1.7, which could result in the different lengths of the assembly. 
+
+When looking at the plots received in the evaluation the two assemblies seem to match quite good. The GC content of the genomes are about the same, 53.72% for my assembly and 54.19% for the authors. The plot over the GC content from Quast is consistent with this. 
+
+My N50 value of 2,577,733 which I believe is quite good since it is equal to the number of bases in my longest contig. I am guessing that this implies that the other contigs that I got were small and part of the contig that the authors decided not to include.
+
+**Differential expression**
+The differential expression of the two cultures were done in DeSeq2 in R. I chose to represent the result from the analysis in a heatmap. On the x-axis the different samples from the culture are displayed, cont is short for continuous and mine for mineral representing the culture grown on chalcopyrite. When looking at the heatmap it is clearly a difference of the two cultures in gene expression. The two clusters have genes that are upregulated for one of them and down regulated for the other. It is worth mentioning that according to the authors there was a surprisingly small difference in the gene expression of the two cultures so even though one can see that there is a difference they expected it to be greater. 
+
+The genes were put in subsets to sort out the genes that have a p-value of 0.05 or less. The remaining genes were sorted on log2 fold change to get the five genes that are the most down- and upregulated between the two cultures. 
+I used the annotation file from Prokka and tried to figure out what these genes do. Three out of the ten genes were hypothetical proteins. However, the two genes that were the highest upregulated, disregarding the second most upregulated gene that is hypothetical, are cobS and cobT. Both genes are upregulated in the continuous culture. They are both involved in the synthesis of vitamin B12 which is a cobalamin. Cobalamins are mentioned in the paper as a protective measure for oxidative stress. According to the paper they found that genes, without mentioning which ones, that are involved in oxidative stress management are upregulated in the continuous culture. 
+
+None of the genes that I found differed the most in gene expression were mentioned in the paper. The paper mostly mentioned different genes that they found when annotating that had different properties for the bacteria to be able to sustain in these environments.
+
+Note: I did a synteny comparison with _L. ferrooxidans_ but the genomes started at different places which made the comparison hard. Because of lack of time I did not try to fix it. However, it was obvious that some genes are present in both bacteria. 
